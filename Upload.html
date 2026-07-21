@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Julkaise kuva | PixNest</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>📸 PixNest</h1>
+
+    <nav>
+        <a href="index.html">Etusivu</a>
+        <a href="profile.html">Profiili</a>
+        <button id="logoutBtn">Kirjaudu ulos</button>
+    </nav>
+</header>
+
+<main>
+
+<section class="upload-box">
+
+    <h2>Julkaise uusi kuva</h2>
+
+    <form id="uploadForm">
+
+        <label for="title">Otsikko</label>
+        <input
+            type="text"
+            id="title"
+            placeholder="Kuvan otsikko"
+            required
+        >
+
+        <label for="description">Kuvaus</label>
+        <textarea
+            id="description"
+            rows="4"
+            placeholder="Kerro jotain kuvasta..."
+        ></textarea>
+
+        <label for="image">Valitse kuva</label>
+        <input
+            type="file"
+            id="image"
+            accept="image/*"
+            required
+        >
+
+        <button type="submit">
+            📤 Julkaise kuva
+        </button>
+
+    </form>
+
+</section>
+
+</main>
+
+<script type="module" src="js/upload.js"></script>
+
+</body>
+</html>
