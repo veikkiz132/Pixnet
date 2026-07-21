@@ -1,0 +1,212 @@
+/* Yleiset asetukset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #111827;
+    color: #ffffff;
+}
+
+/* Header */
+
+header {
+    background: #1f2937;
+    padding: 18px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-bottom: 1px solid #374151;
+}
+
+header h1 {
+    color: #60a5fa;
+}
+
+nav {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+nav a,
+nav button {
+    color: white;
+    text-decoration: none;
+    background: #2563eb;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+nav a:hover,
+nav button:hover {
+    background: #1d4ed8;
+}
+
+/* Hero */
+
+.hero {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #cbd5e1;
+    margin-bottom: 30px;
+}
+
+/* Painikkeet */
+
+.button {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin: 5px;
+}
+
+.button:hover {
+    background: #1d4ed8;
+}
+
+.secondary {
+    background: #4b5563;
+}
+
+.secondary:hover {
+    background: #374151;
+}
+
+/* Lomakkeet */
+
+.login-box,
+.register-box,
+.upload-box {
+    max-width: 500px;
+    margin: 40px auto;
+    background: #1f2937;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.login-box h2,
+.register-box h2,
+.upload-box h2 {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #374151;
+    border-radius: 8px;
+    background: #111827;
+    color: white;
+}
+
+button[type="submit"] {
+    width: 100%;
+    margin-top: 20px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background: #1d4ed8;
+}
+
+/* Julkaisut */
+
+.feed,
+.my-posts {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+#posts,
+#myPosts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.post {
+    background: #1f2937;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.post img {
+    width: 100%;
+    display: block;
+}
+
+.post h3,
+.post p {
+    padding: 10px 15px;
+}
+
+/* Profiili */
+
+.profile {
+    max-width: 700px;
+    margin: 40px auto;
+}
+
+.profile-card {
+    background: #1f2937;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+    margin-top: 50px;
+}
+
+/* Mobiili */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+}
